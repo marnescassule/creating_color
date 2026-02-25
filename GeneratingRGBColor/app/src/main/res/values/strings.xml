@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Generating RGB Color</string>
+    <string name="introduced_text">Adiciona 2 caracteres hexadecimais entre 0-9, A-F or a-f sem o "'#'" for para cada campo.</string>
+    <string name="red_channel">Canal Vermelho</string>
+    <string name="green_channel">Canal Verde</string>
+    <string name="blue_channel">Canal Azul</string>
+</resources>
